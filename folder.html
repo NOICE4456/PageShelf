@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>拾阅 · 保存位置</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="folder.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-head">
+      <img src="icons/icon32.png" alt="">
+      <div>
+        <h1>选择保存位置</h1>
+        <p class="sub">只需设置一次，之后自动记住</p>
+      </div>
+    </header>
+
+    <p class="note">系统文件夹选择框可能会顶掉工具栏小窗，所以请在这个独立小窗里完成设置。</p>
+
+    <div class="current">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3.5 7.4a2 2 0 0 1 2-2h3.4l2 2.2h7.6a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/>
+      </svg>
+      <span class="current-label">当前</span>
+      <span class="current-name" id="currentName">尚未指定</span>
+      <span class="tag" id="permTag" hidden>待授权</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn ghost" id="authBtn" type="button" hidden>允许写入</button>
+      <button class="btn primary" id="pickBtn" type="button">选择文件夹</button>
+    </div>
+
+    <p class="status" id="status"></p>
+    <p class="hint">完成后此窗口会自动关闭，再点一次工具栏图标就能继续收集。</p>
+  </main>
+
+  <script src="db.js"></script>
+  <script src="folder.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "拾阅",
+  "version": "1.4.0",
+  "description": "一键把网页收藏到本地文件夹，离线查看，还能生成简略总结和个人阅读报告。",
+  "minimum_chrome_version": "109",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "拾阅",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs", "pageCapture", "scripting"],
+  "host_permissions": ["<all_urls>"]
+}
